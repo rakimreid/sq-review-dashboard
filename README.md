@@ -2,7 +2,9 @@
 
 An interactive Streamlit dashboard built on 10,000 Singapore Airlines customer reviews. It uses BERTopic topics, BERT sentiment and VADER sentiment.
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app  ← replace this after you deploy
+**Live app:** https://sq-review-dashboard.streamlit.app/
+
+
 
 ## Business case
 - **Stakeholder:** VP, Customer Experience, Singapore Airlines (realistic stakeholder)
